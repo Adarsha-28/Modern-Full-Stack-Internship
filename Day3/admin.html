@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dance Academy | Admin Panel</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="navbar">
+        <a class="brand" href="index.html">
+          <img src="./image/logo.png" alt="Dance Academy logo" />
+          <strong>DANCE <span>ACADEMY</span></strong>
+        </a>
+        <nav class="nav-links">
+          <a href="index.html">HOME</a>
+          <a class="active" href="admin.html">ADMIN</a>
+          <a class="btn" href="login.html">LOGOUT</a>
+        </nav>
+      </header>
+
+      <main class="admin-shell">
+        <aside class="admin-sidebar">
+          <h3>Admin Panel</h3>
+          <a class="active" href="#dashboard">Dashboard</a>
+          <a href="#applications">Applications</a>
+          <a href="#enquiries">Enquiries</a>
+          <a href="#batches">Batches</a>
+        </aside>
+
+        <section class="admin-main">
+          <div class="admin-header" id="dashboard">
+            <div>
+              <p class="eyebrow">ACADEMY OVERVIEW</p>
+              <h1>Dashboard</h1>
+            </div>
+            <a class="btn" href="application.html">NEW APPLICATION</a>
+          </div>
+
+          <div class="grid">
+            <div class="card summary-card">
+              <strong>48</strong>
+              <p>Active Students</p>
+            </div>
+            <div class="card summary-card">
+              <strong>12</strong>
+              <p>New Enquiries</p>
+            </div>
+            <div class="card summary-card">
+              <strong>8</strong>
+              <p>Pending Applications</p>
+            </div>
+          </div>
+
+          <section class="section" id="applications">
+            <h2 class="section-title">Recent <span>Applications</span></h2>
+            <div class="card table-wrap">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Student</th>
+                    <th>Course</th>
+                    <th>Batch</th>
+                    <th>Phone</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Riya Sharma</td>
+                    <td>Hip Hop</td>
+                    <td>Evening</td>
+                    <td>98765 43210</td>
+                    <td><span class="status">Pending</span></td>
+                  </tr>
+                  <tr>
+                    <td>Aarav Mehta</td>
+                    <td>Kathak</td>
+                    <td>Weekend</td>
+                    <td>99887 77665</td>
+                    <td><span class="status">Approved</span></td>
+                  </tr>
+                  <tr>
+                    <td>Neha Iyer</td>
+                    <td>Zumba</td>
+                    <td>Morning</td>
+                    <td>91234 56780</td>
+                    <td><span class="status">Follow Up</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="section" id="enquiries">
+            <h2 class="section-title">Latest <span>Enquiries</span></h2>
+            <div class="grid two">
+              <div class="card">
+                <h3>Priya Kapoor</h3>
+                <p>Interested in Contemporary, evening batch. Asked about fees and trial class.</p>
+              </div>
+              <div class="card">
+                <h3>Manav Rao</h3>
+                <p>Looking for kids dance class for age 8, weekend timing preferred.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="section" id="batches">
+            <h2 class="section-title">Batch <span>Overview</span></h2>
+            <div class="grid">
+              <div class="card">
+                <h3>Morning</h3>
+                <p>Hip Hop, Zumba, Bharatanatyam</p>
+              </div>
+              <div class="card">
+                <h3>Evening</h3>
+                <p>Contemporary, Salsa, Hip Hop</p>
+              </div>
+              <div class="card">
+                <h3>Weekend</h3>
+                <p>Kathak, Kids Dance, Wedding Choreography</p>
+              </div>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
