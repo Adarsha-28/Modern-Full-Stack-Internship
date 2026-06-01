@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dance Academy | Contact Bootstrap</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <style>
+      body {
+        min-height: 100vh;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #ffffff;
+        background:
+          radial-gradient(circle at 80% 10%, rgba(155, 45, 255, 0.4), transparent 32%),
+          radial-gradient(circle at 12% 78%, rgba(255, 45, 191, 0.2), transparent 28%),
+          #06061d;
+      }
+
+      .navbar {
+        padding: 0;
+        background: rgba(4, 4, 18, 0.9);
+        border-bottom: 1px solid rgba(154, 77, 255, 0.28);
+      }
+
+      .navbar .container {
+        width: 100%;
+        max-width: none;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        padding: 22px 8% !important;
+      }
+
+      .brand-logo {
+        width: 150px;
+        height: 75px;
+        object-fit: contain;
+      }
+
+      .navbar-brand {
+        gap: 12px !important;
+        padding: 0;
+        margin: 0;
+        color: #ffffff;
+        font-size: 16px;
+        font-weight: 800;
+        letter-spacing: 1px;
+        line-height: normal;
+      }
+
+      .navbar-brand strong {
+        font-weight: 800;
+        line-height: 1.43;
+      }
+
+      .navbar-brand strong span {
+        display: block;
+        color: #b983ff;
+        font-size: 12px;
+        letter-spacing: 4px;
+      }
+
+      .navbar-nav {
+        align-items: center;
+        gap: 22px;
+        font-size: 13px;
+        font-weight: 700;
+        line-height: normal;
+        
+      }
+
+      .navbar-nav .nav-link,
+      .navbar-nav .btn-purple {
+        margin: 10px;
+      }
+
+      .navbar-dark .navbar-nav .nav-link {
+        padding: 0;
+        color: #ffffff;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0;
+        line-height: normal;
+      }
+
+      .navbar-dark .navbar-nav .nav-link:hover,
+      .navbar-dark .navbar-nav .nav-link.active {
+        color: #c044ff;
+      }
+
+      .text-purple {
+        color: #c934ff;
+      }
+
+      .contact-card,
+      .form-panel {
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 8px;
+        box-shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
+      }
+
+      .form-control,
+      .form-select {
+        color: #ffffff;
+        background-color: rgba(255, 255, 255, 0.08);
+        border-color: rgba(255, 255, 255, 0.18);
+      }
+
+      .form-control::placeholder {
+        color: #aaa6c4;
+      }
+
+      .form-control:focus,
+      .form-select:focus {
+        color: #ffffff;
+        background-color: rgba(255, 255, 255, 0.1);
+        border-color: #c934ff;
+        box-shadow: 0 0 0 0.25rem rgba(201, 52, 255, 0.18);
+      }
+
+      .btn-purple {
+        margin-left: 0 !important;
+        border-radius: 6px;
+        padding: 12px 22px !important;
+        color: #ffffff;
+        background: linear-gradient(135deg, #7a25ff, #d02dff);
+        border: 0;
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 0;
+        line-height: normal;
+      }
+
+      .btn-purple:hover {
+        color: #ffffff;
+        opacity: 0.9;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+      <div class="container py-2">
+        <a class="navbar-brand d-flex align-items-center g-2 fw-bold" href="index.html">
+          <img class="brand-logo" src="./image/logo.png" alt="Dance Academy logo" />
+          <strong>DANCE <span>ACADEMY</span></strong>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <div class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <a class="nav-link" href="index.html">HOME</a>
+            <a class="nav-link" href="about.html">ABOUT</a>
+            <a class="nav-link" href="courses.html">COURSES</a>
+            <a class="nav-link active" href="contact.html">CONTACT</a>
+            <a class="btn btn-purple ms-lg-2 px-4" href="signup.html">JOIN NOW</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container py-5">
+      <div class="row align-items-center g-4 mb-4">
+        <div class="col-lg-7">
+          <p class="text-uppercase fw-bold text-purple mb-2">Get in touch</p>
+          <h1 class="display-4 fw-bold">Contact <span class="text-purple">Us</span></h1>
+          <p class="lead text-white-50">
+            Have questions about classes, fees, batches, or trial sessions? Send a message
+            and our academy team will contact you soon.
+          </p>
+        </div>
+        <div class="col-lg-5">
+          <div class="contact-card p-4">
+            <h2 class="h5 mb-3">Studio Details</h2>
+            <p class="mb-2"><strong>Address:</strong> 123 Dance Street, Mumbai, India</p>
+            <p class="mb-2"><strong>Phone:</strong> +91 98765 43210</p>
+            <p class="mb-0"><strong>Email:</strong> info@danceacademy.com</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="contact-card h-100 p-4">
+            <h3 class="h5">Class Enquiry</h3>
+            <p class="text-white-50 mb-4">
+              Ask about dance styles, batch timing, admission process, or trial class options.
+            </p>
+            <a class="btn btn-outline-light w-100" href="enquiry.html">Open Enquiry Form</a>
+          </div>
+        </div>
+
+        <div class="col-lg-8">
+          <form class="form-panel p-4">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="name" class="form-label">Full Name</label>
+                <input id="name" type="text" class="form-control" placeholder="Enter your name" />
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label">Email Address</label>
+                <input id="email" type="email" class="form-control" placeholder="Enter your email" />
+              </div>
+              <div class="col-md-6">
+                <label for="phone" class="form-label">Phone Number</label>
+                <input id="phone" type="tel" class="form-control" placeholder="Enter phone number" />
+              </div>
+              <div class="col-md-6">
+                <label for="course" class="form-label">Interested Course</label>
+                <select id="course" class="form-select">
+                  <option selected>Choose course</option>
+                  <option>Hip Hop</option>
+                  <option>Bharatanatyam</option>
+                  <option>Contemporary</option>
+                  <option>Salsa</option>
+                  <option>Zumba</option>
+                  <option>Kathak</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="message" class="form-label">Message</label>
+                <textarea
+                  id="message"
+                  class="form-control"
+                  rows="5"
+                  placeholder="Write your message"
+                ></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-purple px-4">Send Message</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

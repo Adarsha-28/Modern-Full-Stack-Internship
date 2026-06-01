@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dance Academy | Enquiry Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="navbar">
+        <a class="brand" href="index.html">
+          <img src="./image/logo.png" alt="Dance Academy logo" />
+          <strong>DANCE <span>ACADEMY</span></strong>
+        </a>
+        <nav class="nav-links">
+          <a href="index.html">HOME</a>
+          <a href="about.html">ABOUT</a>
+          <a href="courses.html">COURSES</a>
+          <a href="contact.html">CONTACT</a>
+          <a class="btn" href="signup.html">JOIN NOW</a>
+        </nav>
+      </header>
+
+      <main class="auth-wrap">
+        <form class="form-box wide">
+          <p class="eyebrow">ASK US ANYTHING</p>
+          <h1>Enquiry <span>Form</span></h1>
+          <p>Send your details and our team will contact you with batch, fee, and course information.</p>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input id="name" type="text" placeholder="Enter your full name" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input id="phone" type="tel" placeholder="Enter your phone number" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input id="email" type="email" placeholder="Enter your email" />
+            </div>
+            <div class="form-group">
+              <label for="course">Interested Course</label>
+              <select id="course">
+                <option>Hip Hop</option>
+                <option>Bharatanatyam</option>
+                <option>Contemporary</option>
+                <option>Salsa</option>
+                <option>Zumba</option>
+                <option>Kathak</option>
+                <option>Kids Dance</option>
+                <option>Wedding Choreography</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="level">Dance Level</label>
+              <select id="level">
+                <option>Beginner</option>
+                <option>Intermediate</option>
+                <option>Advanced</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="timing">Preferred Timing</label>
+              <select id="timing">
+                <option>Morning Batch</option>
+                <option>Evening Batch</option>
+                <option>Weekend Batch</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Tell us what you want to know"></textarea>
+          </div>
+
+          <button class="btn" type="submit">SUBMIT ENQUIRY</button>
+        </form>
+      </main>
+    </div>
+  </body>
+</html>
